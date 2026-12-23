@@ -99,6 +99,18 @@ a{color:inherit;text-decoration:none}
 @keyframes xmas-fall{from{transform:translate3d(0,-240px,0)}to{transform:translate3d(0,0,0)}}
 @keyframes xmas-fall-2{from{transform:translate3d(0,-340px,0)}to{transform:translate3d(0,0,0)}}
 @media (prefers-reduced-motion:reduce){#xmas-snow::before,#xmas-snow::after{animation:none;opacity:.35}}
+.xmas{position:relative}
+#xmas-deco{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.xmas .topbar,.xmas main,.xmas .foot{position:relative;z-index:1}
+.xd{position:absolute;display:block;aspect-ratio:1;background-repeat:no-repeat;background-size:contain;opacity:.26}
+#xmas-ground{position:absolute;left:0;right:0;bottom:0;height:180px;pointer-events:none}
+#xmas-ground svg{display:block;width:100%;height:100%}
+#xmas-ground .xg-tree{position:absolute;bottom:26px;inset-inline-end:8%;width:64px;opacity:.95;filter:drop-shadow(0 4px 8px rgba(120,80,45,.18))}
+@media (max-width:559px){#xmas-ground{height:130px}#xmas-ground .xg-tree{width:44px;bottom:16px;inset-inline-end:6%}}
+.xd--tree{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.6l4.9 6.6h-2.8L18.4 15h-3.4l3.6 4.6H5.4L9 15H5.6l4.3-5.8H7.1z' fill='%232F7D4F'/%3E%3Crect x='10.8' y='19.6' width='2.4' height='2.8' rx='.5' fill='%238B5A2B'/%3E%3Ccircle cx='12' cy='3.2' r='1.7' fill='%23E0553F'/%3E%3C/svg%3E")}
+.xd--ball{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='14' r='8' fill='%23E0553F'/%3E%3Ccircle cx='9.4' cy='11.4' r='2.2' fill='%23fff' opacity='.45'/%3E%3Crect x='10.6' y='2.6' width='2.8' height='3.4' rx='.7' fill='%23C9A227'/%3E%3C/svg%3E")}
+.xd--star{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.4l2.6 6.2 6.7.5-5.1 4.4 1.6 6.5L12 16.5 6.2 20l1.6-6.5L2.7 9.1l6.7-.5z' fill='%23D9A72B'/%3E%3C/svg%3E")}
+@media (max-width:559px){.xd{opacity:.2}.xd--hide-sm{display:none}}
 @media (max-width:559px){#xmas-snow::after{opacity:.4}}
 </style>
 <!-- ===== END CHRISTMAS SEASON BLOCK ===== -->
@@ -107,6 +119,26 @@ a{color:inherit;text-decoration:none}
 
 <div id="xmas-snow" aria-hidden="true"></div>
 <div id="xmas-ribbon" aria-hidden="true"></div>
+<div id="xmas-deco" aria-hidden="true">
+  <i class="xd xd--tree" style="top:4%;left:2.2%;width:36px"></i>
+  <i class="xd xd--ball" style="top:9%;right:3%;width:18px"></i>
+  <i class="xd xd--star xd--hide-sm" style="top:14%;left:5%;width:16px"></i>
+  <i class="xd xd--tree" style="top:20%;right:2%;width:30px"></i>
+  <i class="xd xd--ball" style="top:27%;left:3%;width:20px"></i>
+  <i class="xd xd--tree xd--hide-sm" style="top:35%;left:1.8%;width:26px"></i>
+  <i class="xd xd--star" style="top:42%;right:5%;width:18px"></i>
+  <i class="xd xd--ball" style="top:50%;right:2.4%;width:22px"></i>
+  <i class="xd xd--tree" style="top:58%;right:1.8%;width:32px"></i>
+  <i class="xd xd--ball xd--hide-sm" style="top:66%;left:2.4%;width:18px"></i>
+  <i class="xd xd--tree" style="top:74%;left:2%;width:30px"></i>
+  <i class="xd xd--star xd--hide-sm" style="top:82%;right:4%;width:16px"></i>
+  <i class="xd xd--tree" style="top:90%;right:2.2%;width:26px"></i>
+  <i class="xd xd--ball" style="top:96%;left:3%;width:20px"></i>
+  <div id="xmas-ground">
+    <svg viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true"><path d="M0,96 C200,44 380,124 620,86 C860,48 1040,132 1240,92 C1320,76 1380,72 1440,80 L1440,180 L0,180 Z" fill="#ffffff"/><path d="M0,120 C240,84 420,146 700,116 C980,86 1180,150 1440,112 L1440,180 L0,180 Z" fill="#FDF9F3"/></svg>
+    <span class="xd xd--tree xg-tree" style="position:absolute"></span>
+  </div>
+</div>
 <header class="topbar"><b>Bobo Bear Family</b><span class="ar-sub">بوبو الدب</span></header>
 
 <main class="wrap">
