@@ -16,10 +16,10 @@
 <style>
 @font-face{font-family:'Baloo Bhaijaan 2';font-style:normal;font-weight:400 800;font-display:swap;src:url(../fonts/baloo-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;}
 @font-face{font-family:'Baloo Bhaijaan 2';font-style:normal;font-weight:400 800;font-display:swap;src:url(../fonts/baloo-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
-:root{--cream:#FFF7EC;--card:#fff;--ink:#4A3123;--ink-soft:#8A7060;--line:#F2DFC9;--red:#E0553F;--red-2:#C8452F;--shadow:0 12px 28px rgba(120,80,45,.10),0 2px 6px rgba(120,80,45,.06);}
+:root{--cream:#F6FAFF;--card:#fff;--ink:#4A3123;--ink-soft:#8A7060;--line:#DCEAF6;--red:#E0553F;--red-2:#C8452F;--shadow:0 12px 28px rgba(80,120,160,.12),0 2px 6px rgba(80,120,160,.07);}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:'Baloo Bhaijaan 2','Segoe UI',Tahoma,Arial,sans-serif;font-size:17px;line-height:1.75}
+body{margin:0;background:linear-gradient(180deg,#FFFFFF 0%,#F6FAFF 45%,#E9F3FC 100%);color:var(--ink);font-family:'Baloo Bhaijaan 2','Segoe UI',Tahoma,Arial,sans-serif;font-size:17px;line-height:1.75}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 .wrap{width:min(100% - 36px,1000px);margin-inline:auto}
@@ -28,7 +28,7 @@ a{color:inherit;text-decoration:none}
 .topbar .en{font-size:10px;letter-spacing:.24em;color:var(--ink-soft);font-weight:600}
 .topbar .ar-sub{font-size:11.5px;color:var(--ink-soft);font-weight:600}
 .hero{text-align:center;padding:6px 0 0}
-.hero__frame{width:min(100%,470px);margin:0 auto;border-radius:36px;overflow:hidden;box-shadow:var(--shadow);background:#E9DECD}
+.hero__frame{width:min(100%,470px);margin:0 auto;border-radius:36px;overflow:hidden;box-shadow:var(--shadow);background:#E6EFF7}
 .hero h1{margin:20px 0 0;font-size:clamp(27px,6.6vw,40px);line-height:1.35;font-weight:800}
 .hero .lead{margin:6px 0 0;color:var(--ink-soft);font-size:clamp(15px,4.1vw,19px);font-weight:600}
 .hero .en{margin:8px 0 0;font-size:11.5px;letter-spacing:.05em;color:#A99080}
@@ -37,7 +37,7 @@ a{color:inherit;text-decoration:none}
 .sec__head h2{margin:0;font-size:clamp(21px,5.2vw,27px);font-weight:800;line-height:1.4}
 .sec__head span{display:block;font-size:10.5px;letter-spacing:.2em;color:var(--ink-soft);font-weight:600;margin-top:3px}
 .socials{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;list-style:none;margin:0;padding:0}
-.socials a{display:flex;flex-direction:column;align-items:center;gap:7px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:15px 10px 13px;box-shadow:0 6px 16px rgba(120,80,45,.06);transition:transform .18s ease,box-shadow .18s ease}
+.socials a{display:flex;flex-direction:column;align-items:center;gap:7px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:15px 10px 13px;box-shadow:0 6px 16px rgba(80,120,160,.06);transition:transform .18s ease,box-shadow .18s ease}
 .socials a:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
 .socials svg{width:29px;height:29px}
 .socials .ar{font-weight:700;font-size:15px;line-height:1.2}
@@ -47,8 +47,8 @@ a{color:inherit;text-decoration:none}
 .s--fb svg{fill:#1877F2}
 .s--tg svg{fill:#26A5E4}
 .books{display:grid;grid-template-columns:1fr;gap:16px}
-.book{background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 8px 20px rgba(120,80,45,.07);display:flex;flex-direction:column}
-.book__cover{background:#FDF2E6;padding:18px;display:grid;place-items:center}
+.book{background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 8px 20px rgba(80,120,160,.07);display:flex;flex-direction:column}
+.book__cover{background:#F4FAFF;padding:18px;display:grid;place-items:center}
 .book__cover img{border-radius:12px;box-shadow:0 10px 20px rgba(90,60,30,.18);max-height:300px;width:auto}
 .book__body{padding:14px 18px 18px;text-align:center;display:flex;flex-direction:column;align-items:center;flex:1}
 .book__body h3{margin:0;font-size:17px;font-weight:700;line-height:1.4}
@@ -57,16 +57,16 @@ a{color:inherit;text-decoration:none}
 .book__link:hover{background:var(--red-2)}
 .book__link svg{width:15px;height:15px}
 .eps{display:grid;grid-template-columns:1fr;gap:14px}
-.ep{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 6px 16px rgba(120,80,45,.06);transition:transform .18s ease,box-shadow .18s ease}
+.ep{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 6px 16px rgba(80,120,160,.06);transition:transform .18s ease,box-shadow .18s ease}
 .ep:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
-.ep img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#EFE2D0}
+.ep img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#E7F0F8}
 .ep__t{padding:11px 14px 14px;font-size:13.5px;font-weight:600;line-height:1.45;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
-.ep__lesson{display:block;margin:8px 12px 12px;padding:10px 12px;border-radius:16px;background:linear-gradient(180deg,#FFF4D8,#FFE9BE);box-shadow:0 4px 12px rgba(120,80,45,.06);text-align:center;font-size:13px;color:#6E4F22;font-weight:800;line-height:1.55}
+.ep__lesson{display:block;margin:8px 12px 12px;padding:10px 12px;border-radius:16px;background:linear-gradient(180deg,#FFFFFF,#EDF7FF);box-shadow:0 4px 12px rgba(80,120,160,.10);text-align:center;font-size:13px;color:#6E4F22;font-weight:800;line-height:1.55}
 .ep__lesson:empty{display:none}
 .ep__lesson .en{display:block;margin-top:3px;font-size:10.5px;color:#9C7B41;font-weight:600;line-height:1.45}
 .ep:has(.ep__lesson) .ep__t{padding-bottom:6px}
 .ep__badge{font-size:10px;font-weight:700;color:var(--red-2);background:#FFE7E1;border-radius:999px;padding:2px 9px;line-height:1.6}
-.lesson{background:linear-gradient(180deg,#FFF4D8,#FFE9BE);border-radius:30px;padding:28px 22px;text-align:center;box-shadow:var(--shadow)}
+.lesson{background:linear-gradient(180deg,#FFFFFF,#EAF5FF);border-radius:30px;padding:28px 22px;text-align:center;box-shadow:var(--shadow)}
 .lesson p{margin:0;font-size:clamp(18px,4.7vw,24px);font-weight:800;line-height:1.65}
 .lesson .en{margin-top:9px;font-size:12.5px;color:#9C7B41;font-weight:600}
 .foot{margin-top:44px;padding:26px 0 36px;border-top:1px solid var(--line);text-align:center;font-size:13px;color:var(--ink-soft)}
@@ -78,54 +78,69 @@ a{color:inherit;text-decoration:none}
 @media(min-width:560px){.socials{grid-template-columns:repeat(3,1fr)}.books{grid-template-columns:repeat(2,1fr)}.eps{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:900px){.socials{grid-template-columns:repeat(5,1fr)}.eps{grid-template-columns:repeat(3,1fr)}.hero__frame{width:min(100%,520px)}.sec{padding-top:46px}}
 .topbar{position:relative}
-.lang{position:absolute;inset-inline-end:0;top:16px;display:flex;gap:6px}
+.lang{position:absolute;inset-inline-end:14px;top:14px;display:flex;gap:6px}
 .lang a{font-size:11.5px;font-weight:800;letter-spacing:.08em;color:#8A7060;background:#fff;border:1px solid #F2DFC9;border-radius:999px;padding:4px 11px;line-height:1.4;transition:background .15s ease,color .15s ease}
 .lang a.is-active{background:#E0553F;color:#fff;border-color:#E0553F}
 html[lang=en] .sec__head span{display:none}
-@media (max-width:559px){.lang{top:12px}.lang a{padding:3px 9px;font-size:11px}}
+@media (max-width:559px){.lang{top:11px;inset-inline-end:10px}.lang a{padding:3px 9px;font-size:11px}}
 </style>
 <!-- ===== CHRISTMAS SEASON BLOCK — delete this whole block (and the class "xmas" on <body>) to remove ===== -->
 <style id="xmas-style">
-.xmas{background:linear-gradient(180deg,#FFF0E4 0,var(--cream) 460px) no-repeat}
+.xmas{background:linear-gradient(180deg,#FFFFFF 0,#F2F9FF 460px) no-repeat}
 .xmas .topbar b::before{content:"";display:inline-block;width:17px;height:17px;margin-inline-end:6px;vertical-align:-2px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3l4.6 6.4h-2.6L18 16h-3.2l3.4 4.4H5.8L9.2 16H6l4-6.6H7.4z' fill='%232F7D4F'/%3E%3Crect x='10.7' y='20' width='2.6' height='3' rx='.6' fill='%238B5A2B'/%3E%3Ccircle cx='12' cy='3.6' r='1.9' fill='%23E0553F'/%3E%3C/svg%3E") center/contain no-repeat}
-.xmas .hero__frame{box-shadow:0 0 0 6px #fff,0 14px 30px rgba(120,80,45,.16),0 0 0 8px rgba(224,85,63,.18)}
+.xmas .hero__frame{box-shadow:0 0 0 6px #fff,0 14px 30px rgba(80,120,160,.16),0 0 0 8px rgba(224,85,63,.18)}
 .xmas .sec__head h2{color:#8C3A2B}
 #xmas-ribbon{position:fixed;top:0;left:0;right:0;height:7px;z-index:12;pointer-events:none;
   background:repeating-linear-gradient(90deg,#E0553F 0 16px,#fff 16px 22px,#2F7D4F 22px 38px,#fff 38px 44px)}
 #xmas-snow{position:fixed;inset:0;z-index:11;pointer-events:none;overflow:hidden}
-#xmas-snow::before,#xmas-snow::after{content:"";position:absolute;inset:-20% -20% 0;background-repeat:repeat;
-  background-image:
-    radial-gradient(2.2px 2.2px at 24px 18px,#fff 50%,transparent 51%),
-    radial-gradient(1.6px 1.6px at 78px 96px,#fff 50%,transparent 51%),
-    radial-gradient(2.8px 2.8px at 132px 52px,#fff 50%,transparent 51%),
-    radial-gradient(1.8px 1.8px at 170px 130px,#fff 50%,transparent 51%),
-    radial-gradient(2.4px 2.4px at 52px 158px,#fff 50%,transparent 51%),
-    radial-gradient(1.5px 1.5px at 108px 200px,#fff 50%,transparent 51%);
-  background-size:220px 240px;opacity:.9;animation:xmas-fall 16s linear infinite}
-#xmas-snow::after{background-size:320px 340px;opacity:.55;animation-name:xmas-fall-2;animation-duration:26s;animation-delay:-9s;
-  filter:blur(.4px)}
-@keyframes xmas-fall{from{transform:translate3d(0,-240px,0)}to{transform:translate3d(0,0,0)}}
-@keyframes xmas-fall-2{from{transform:translate3d(0,-340px,0)}to{transform:translate3d(0,0,0)}}
-@media (prefers-reduced-motion:reduce){#xmas-snow::before,#xmas-snow::after{animation:none;opacity:.35}}
+#xmas-snow i{position:absolute;top:-40px;display:block;aspect-ratio:1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg stroke='%23A8CCE8' stroke-width='1.5' stroke-linecap='round' fill='none'%3E%3Cpath d='M12 1.6v20.8'/%3E%3Cpath d='M3 6.8l18 10.4'/%3E%3Cpath d='M21 6.8L3 17.2'/%3E%3Cpath d='M12 5.4 9.7 7.7M12 5.4l2.3 2.3M12 18.6l-2.3-2.3M12 18.6l2.3-2.3'/%3E%3Cpath d='M6.4 4.9 6.2 8.2M17.6 19.1l.2-3.3M17.6 4.9l.2 3.3M6.4 19.1l-.2-3.3'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;opacity:var(--o,.7);filter:drop-shadow(0 1px 1px rgba(120,155,190,.35));animation:xmas-fall var(--d,16s) linear infinite;animation-delay:var(--dl,0s);will-change:transform}
+@keyframes xmas-fall{from{transform:translate3d(0,-40px,0) rotate(0deg)}to{transform:translate3d(var(--x,0px),112vh,0) rotate(var(--r,180deg))}}
+@media (prefers-reduced-motion:reduce){#xmas-snow{display:none}}
 .xmas{position:relative}
 #xmas-deco{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 .xmas .topbar,.xmas main,.xmas .foot{position:relative;z-index:1}
 .xd{position:absolute;display:block;aspect-ratio:1;background-repeat:no-repeat;background-size:contain;opacity:.26}
 #xmas-ground{position:absolute;left:0;right:0;bottom:0;height:180px;pointer-events:none}
 #xmas-ground svg{display:block;width:100%;height:100%}
-#xmas-ground .xg-tree{position:absolute;bottom:26px;inset-inline-end:8%;width:64px;opacity:.95;filter:drop-shadow(0 4px 8px rgba(120,80,45,.18))}
+#xmas-ground .xg-tree{position:absolute;bottom:26px;inset-inline-end:8%;width:64px;opacity:.95;filter:drop-shadow(0 4px 8px rgba(80,120,160,.18))}
 @media (max-width:559px){#xmas-ground{height:130px}#xmas-ground .xg-tree{width:44px;bottom:16px;inset-inline-end:6%}}
 .xd--tree{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.6l4.9 6.6h-2.8L18.4 15h-3.4l3.6 4.6H5.4L9 15H5.6l4.3-5.8H7.1z' fill='%232F7D4F'/%3E%3Crect x='10.8' y='19.6' width='2.4' height='2.8' rx='.5' fill='%238B5A2B'/%3E%3Ccircle cx='12' cy='3.2' r='1.7' fill='%23E0553F'/%3E%3C/svg%3E")}
 .xd--ball{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='14' r='8' fill='%23E0553F'/%3E%3Ccircle cx='9.4' cy='11.4' r='2.2' fill='%23fff' opacity='.45'/%3E%3Crect x='10.6' y='2.6' width='2.8' height='3.4' rx='.7' fill='%23C9A227'/%3E%3C/svg%3E")}
 .xd--star{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.4l2.6 6.2 6.7.5-5.1 4.4 1.6 6.5L12 16.5 6.2 20l1.6-6.5L2.7 9.1l6.7-.5z' fill='%23D9A72B'/%3E%3C/svg%3E")}
-@media (max-width:559px){.xd{opacity:.2}.xd--hide-sm{display:none}}
-@media (max-width:559px){#xmas-snow::after{opacity:.4}}
+@media (max-width:559px){.xd{opacity:.2}.xd--hide-sm,#xmas-snow .sm-hide{display:none}}
 </style>
 <!-- ===== END CHRISTMAS SEASON BLOCK ===== -->
 </head>
 <body class="xmas">
 
-<div id="xmas-snow" aria-hidden="true"></div>
+<div id="xmas-snow" aria-hidden="true">
+  <i class="sm-hide" style="left:64.3%;width:18px;--d:22.3s;--dl:-15.0s;--o:0.8;--x:-12px;--r:120deg"></i>
+  <i class="sm-hide" style="left:17.2%;width:18px;--d:22.1s;--dl:-13.9s;--o:0.77;--x:3px;--r:120deg"></i>
+  <i style="left:62.2%;width:18px;--d:13.6s;--dl:-22.8s;--o:0.88;--x:15px;--r:360deg"></i>
+  <i class="sm-hide" style="left:51.7%;width:12px;--d:17.8s;--dl:-2.0s;--o:0.78;--x:-2px;--r:300deg"></i>
+  <i style="left:30.5%;width:18px;--d:13.3s;--dl:-26.6s;--o:0.79;--x:13px;--r:120deg"></i>
+  <i class="sm-hide" style="left:60.3%;width:8px;--d:13.4s;--dl:-26.2s;--o:0.71;--x:8px;--r:240deg"></i>
+  <i class="sm-hide" style="left:71.7%;width:12px;--d:14.5s;--dl:-1.7s;--o:0.85;--x:1px;--r:120deg"></i>
+  <i style="left:83.5%;width:9px;--d:26.2s;--dl:-16.4s;--o:0.76;--x:7px;--r:300deg"></i>
+  <i class="sm-hide" style="left:76.4%;width:11px;--d:18.4s;--dl:-10.5s;--o:0.53;--x:-2px;--r:360deg"></i>
+  <i style="left:76.0%;width:10px;--d:24.4s;--dl:-8.8s;--o:0.89;--x:-2px;--r:300deg"></i>
+  <i class="sm-hide" style="left:82.7%;width:8px;--d:19.2s;--dl:-19.3s;--o:0.76;--x:18px;--r:180deg"></i>
+  <i class="sm-hide" style="left:48.1%;width:11px;--d:15.3s;--dl:-18.1s;--o:0.89;--x:2px;--r:240deg"></i>
+  <i style="left:38.8%;width:16px;--d:20.3s;--dl:-25.4s;--o:0.87;--x:-8px;--r:120deg"></i>
+  <i class="sm-hide" style="left:58.0%;width:10px;--d:18.7s;--dl:-13.7s;--o:0.51;--x:-4px;--r:120deg"></i>
+  <i style="left:54.1%;width:16px;--d:23.3s;--dl:-20.1s;--o:0.51;--x:-2px;--r:240deg"></i>
+  <i class="sm-hide" style="left:17.9%;width:10px;--d:21.9s;--dl:-0.9s;--o:0.8;--x:10px;--r:240deg"></i>
+  <i class="sm-hide" style="left:8.1%;width:10px;--d:22.9s;--dl:-7.6s;--o:0.49;--x:-2px;--r:120deg"></i>
+  <i style="left:29.3%;width:11px;--d:17.5s;--dl:-22.7s;--o:0.47;--x:11px;--r:300deg"></i>
+  <i class="sm-hide" style="left:33.9%;width:14px;--d:22.4s;--dl:-0.1s;--o:0.62;--x:17px;--r:120deg"></i>
+  <i style="left:59.4%;width:10px;--d:16.2s;--dl:-4.7s;--o:0.88;--x:-6px;--r:240deg"></i>
+  <i class="sm-hide" style="left:58.4%;width:13px;--d:22.7s;--dl:-20.7s;--o:0.52;--x:-7px;--r:240deg"></i>
+  <i class="sm-hide" style="left:53.1%;width:12px;--d:26.5s;--dl:-3.7s;--o:0.49;--x:1px;--r:300deg"></i>
+  <i style="left:40.7%;width:16px;--d:15.9s;--dl:-7.8s;--o:0.49;--x:16px;--r:240deg"></i>
+  <i class="sm-hide" style="left:79.6%;width:11px;--d:20.7s;--dl:-8.3s;--o:0.71;--x:18px;--r:120deg"></i>
+  <i style="left:24.9%;width:18px;--d:15.9s;--dl:-25.7s;--o:0.47;--x:10px;--r:120deg"></i>
+  <i class="sm-hide" style="left:3.9%;width:13px;--d:16.5s;--dl:-1.0s;--o:0.9;--x:10px;--r:120deg"></i>
+</div>
 <div id="xmas-ribbon" aria-hidden="true"></div>
 <div id="xmas-deco" aria-hidden="true">
   <i class="xd xd--tree" style="top:4%;left:2.2%;width:36px"></i>
@@ -256,16 +271,10 @@ html[lang=en] .sec__head span{display:none}
       <a class="ep" href="https://www.youtube.com/watch?v=YPhR9vpOlbw" target="_blank" rel="noopener">
         <img src="../img/ep-YPhR9vpOlbw.webp" width="640" height="360" alt="Bobo and the big bike race" loading="lazy">
         <div class="ep__t" lang="en" dir="ltr">Bobo and the Big Bike Race <span class="ep__badge">In Arabic</span></div>
-        <div class="ep__lesson"></div>
+        <div class="ep__lesson">❤️ Bobo teaches kids to take care of whoever runs beside them.</div>
       </a>
 
     </div>
-  </section>
-
-  <section class="sec" aria-label="Bobo's lesson">
-    <div class="lesson">
-      <p>Take care of whoever runs beside you ❤️</p>
-          </div>
   </section>
 
 </main>
