@@ -108,6 +108,15 @@ html[lang=en] .sec__head span{display:none}
 .xd--ball{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='14' r='8' fill='%23E0553F'/%3E%3Ccircle cx='9.4' cy='11.4' r='2.2' fill='%23fff' opacity='.45'/%3E%3Crect x='10.6' y='2.6' width='2.8' height='3.4' rx='.7' fill='%23C9A227'/%3E%3C/svg%3E")}
 .xd--star{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.4l2.6 6.2 6.7.5-5.1 4.4 1.6 6.5L12 16.5 6.2 20l1.6-6.5L2.7 9.1l6.7-.5z' fill='%23D9A72B'/%3E%3C/svg%3E")}
 @media (max-width:559px){.xd{opacity:.2}.xd--hide-sm,#xmas-snow .sm-hide{display:none}}
+#xmas-music{position:fixed;inset-inline-start:14px;bottom:14px;z-index:13;width:46px;height:46px;border-radius:50%;
+  display:grid;place-items:center;padding:0;cursor:pointer;background:#fff;color:#C8452F;
+  border:2px solid #F3C9B8;box-shadow:0 8px 20px rgba(80,120,160,.18);transition:transform .15s ease,background .15s ease,color .15s ease}
+#xmas-music:hover{transform:translateY(-2px)}
+#xmas-music svg{width:22px;height:22px;fill:currentColor}
+#xmas-music.is-on{background:#E0553F;color:#fff;border-color:#C8452F}
+#xmas-music.is-on::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid rgba(224,85,63,.35);animation:xmas-pulse 2.4s ease-out infinite}
+@keyframes xmas-pulse{0%{transform:scale(.9);opacity:.9}70%{transform:scale(1.25);opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){#xmas-music.is-on::after{animation:none;opacity:.5}}
 </style>
 <!-- ===== END CHRISTMAS SEASON BLOCK ===== -->
 </head>
@@ -162,6 +171,10 @@ html[lang=en] .sec__head span{display:none}
     <span class="xd xd--tree xg-tree" style="position:absolute"></span>
   </div>
 </div>
+<button id="xmas-music" type="button" aria-pressed="false" aria-label="Play Christmas music" title="Christmas music">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 3.5v11.2a3.2 3.2 0 1 1-2-2.96V7.2l-7 1.5v8a3.2 3.2 0 1 1-2-2.96V6.3l11-2.8z"/></svg>
+</button>
+<audio id="xmas-audio" src="../audio/jingle.mp3" loop preload="none"></audio>
 <nav class="lang" aria-label="Language"><a href="../ar/" data-lang="ar">AR</a><a href="../en/" data-lang="en" class="is-active">EN</a></nav>
 <header class="topbar"><b>Bobo Bear Family</b><span class="ar-sub">Bobo the Bear</span></header>
 
@@ -291,6 +304,37 @@ html[lang=en] .sec__head span{display:none}
   <span>© Bobo Bear Family</span>
 </footer>
 
+<script id="xmas-script">
+(function(){
+  var a=document.getElementById('xmas-audio'), b=document.getElementById('xmas-music');
+  if(!a||!b) return;
+  a.volume=0.3;
+  var KEY='xmas-music', pref=null;
+  try{pref=localStorage.getItem(KEY);}catch(e){}
+  var muted = (pref==='off');
+  function ui(on){ b.classList.toggle('is-on', !!on); b.setAttribute('aria-pressed', on?'true':'false'); }
+  function start(){ if(muted) return; var p=a.play(); if(p&&p.catch){p.catch(function(){});} }
+  a.addEventListener('play',function(){ui(true);});
+  a.addEventListener('pause',function(){ui(false);});
+  start();                       // 1) try autoplay on load
+  function first(e){
+    if(e && e.target && b.contains(e.target)) return;
+    start();                     // 2) first interaction anywhere starts it
+    window.removeEventListener('pointerdown',first,true);
+    window.removeEventListener('touchstart',first,true);
+    window.removeEventListener('keydown',first,true);
+  }
+  window.addEventListener('pointerdown',first,true);
+  window.addEventListener('touchstart',first,true);
+  window.addEventListener('keydown',first,true);
+  b.addEventListener('click',function(){   // 3) mute / unmute
+    if(a.paused){ muted=false; try{localStorage.setItem(KEY,'on');}catch(e){} start(); }
+    else { muted=true; try{localStorage.setItem(KEY,'off');}catch(e){} a.pause(); }
+    ui(!a.paused);
+  });
+  a.addEventListener('ended',function(){a.currentTime=0;start();});
+})();
+</script>
 <script id="lang-script">
 (function(){
   var h=location.hash||'';
